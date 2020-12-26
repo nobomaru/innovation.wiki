@@ -8,4 +8,4 @@
 
 **学習用資料**
 * [[統計学]]
-* [[jupyter+notebook]]
+* [[Jupyter Pandas]]
