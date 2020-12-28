@@ -1,4 +1,4 @@
-Jupyter + Pandasのセットアップ（[参考](https://qiita.com/junichiro/items/fe312b0fae65e7baad90)）
+* [Jupyter + Pandasのセットアップ参考](https://qiita.com/junichiro/items/fe312b0fae65e7baad90)
 
 ````brew install anyenv
 anyenv init
@@ -17,3 +17,6 @@ Jupyter Notebookの実行
 ````
 % jupyter notebook
 ````
+
+* [matplotlibで忘れがちな文法まとめ](https://qiita.com/okadate/items/00227316187b60f861f5)
+* [Jupyter NotebookのTipsまとめ](https://cyberagent.ai/blog/tech/data_science/2317/)
