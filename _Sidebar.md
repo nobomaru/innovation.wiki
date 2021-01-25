@@ -8,5 +8,6 @@
 * [[データベース]]
 
 **学習用資料**
+* [[Dynamic Capabilities]]
 * [[統計学]]
 * [[Jupyter Pandas]]
