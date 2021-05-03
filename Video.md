@@ -1,0 +1,1 @@
+[The Business of Platforms (Cusumano, 2019)](https://www.youtube.com/watch?v=Yo0ydXtVjGk)
